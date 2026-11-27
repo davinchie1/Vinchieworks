@@ -9,7 +9,7 @@ images/       All photos and logos
 robots.txt    Tells search engines they may index the site
 sitemap.xml   List of pages for Google and Bing
 
-STEP 1: Set up the form inbox (about 5 minutes, do this first)
+STEP 1: Form inbox (DONE: forms are connected to https://formspree.io/f/moedbkep)
 ---------------------------------------------------------------
 GoDaddy web hosting can't email form entries on its own, so the forms use
 Formspree, a form service.
