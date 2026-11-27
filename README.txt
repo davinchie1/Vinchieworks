@@ -14,10 +14,10 @@ STEP 1: Form inbox (DONE: forms are connected to https://formspree.io/f/moedbkep
 GoDaddy web hosting can't email form entries on its own, so the forms use
 Formspree, a form service.
 
-1. Go to formspree.io and sign up with info@davinchieworks.com
+1. Go to formspree.io and sign up with info@adeaderele.com
    (confirm the email it sends you).
 2. Click "+ New form". Name it "Website leads". Make sure the
-   recipient email is info@davinchieworks.com.
+   recipient email is info@adeaderele.com.
 3. Formspree shows your form endpoint. It looks like:
       https://formspree.io/f/abcdwxyz
    Copy it.
@@ -53,7 +53,7 @@ STEP 3: Test before you announce it
 -----------------------------------
 - Open each of the five forms, fill it in, and submit.
   You should see the thank-you message, and an email should arrive
-  at info@davinchieworks.com within a minute or two.
+  at info@adeaderele.com within a minute or two.
 - The first submission may ask you to confirm the form in Formspree.
   Click the link in that email.
 - Check the site on your phone.
