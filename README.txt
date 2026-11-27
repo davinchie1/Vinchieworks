@@ -47,7 +47,7 @@ STEP 2: Upload to GoDaddy
 4. Back in File Manager, right-click the zip > "Extract" into public_html.
    Make sure index.html, privacy.html and the images folder sit
    directly inside public_html, not inside another folder.
-5. Visit https://davinchieworks.com. The site should load.
+5. Visit https://adeaderele.com. The site should load.
 
 STEP 3: Test before you announce it
 -----------------------------------
@@ -82,11 +82,11 @@ phone, areas served, HomeSmart), a sitemap, social-share previews and
 fast-loading images. These steps do the rest:
 
 1. Turn on HTTPS. In GoDaddy, make sure an SSL certificate is active for
-   davinchieworks.com, and turn on "Force HTTPS" if it's offered. Google
+   adeaderele.com, and turn on "Force HTTPS" if it's offered. Google
    favors secure sites, and the site's settings assume https://.
 
 2. Google Search Console (free): search.google.com/search-console
-   - Add the property davinchieworks.com and verify it (GoDaddy can add the
+   - Add the property adeaderele.com and verify it (GoDaddy can add the
      verification record to your domain for you).
    - Under Sitemaps, submit:  sitemap.xml
    - Use "URL inspection" > "Request indexing" for the homepage.
@@ -103,7 +103,7 @@ fast-loading images. These steps do the rest:
 
 5. Keep your name, address and phone identical everywhere: Zillow,
    Realtor.com, HomeSmart's agent page, Facebook, Instagram, LinkedIn.
-   Link each of those back to davinchieworks.com.
+   Link each of those back to adeaderele.com.
 
 6. Add fresh content over time. New Win stories and area photos help.
    Each change: update the file, re-upload, and update <lastmod> in

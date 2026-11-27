@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://davinchieworks.com/sitemap.xml
+Sitemap: https://adeaderele.com/sitemap.xml
