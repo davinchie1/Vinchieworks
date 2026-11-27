@@ -510,23 +510,28 @@ var FORM_ENDPOINT = "https://formspree.io/f/moedbkep";
             document.querySelector('[data-thanks="' + k + '"]').hidden = false;
             return;
           }
-          // Show Formspree's own error messages (e.g. an invalid email), if it sent any
+          // Formspree sent field errors (e.g. an invalid email): show them.
+          // Anything else (reCAPTCHA, a form still awaiting confirmation, etc.):
+          // hand the form to Formspree directly so the lead is never lost.
           return r.json().catch(function () { return {}; }).then(function (data) {
-            var msgs = (data && data.errors || []).map(function (e) {
-              if (!e.message) return '';
-              var f = e.field ? e.field.replace(/_/g, ' ') : '';
-              var m = f ? f.charAt(0).toUpperCase() + f.slice(1) + ' ' + e.message : e.message;
+            var msgs = (data && data.errors || []).filter(function (e) { return e.field && e.message; }).map(function (e) {
+              var f = e.field.replace(/_/g, ' ');
+              var m = f.charAt(0).toUpperCase() + f.slice(1) + ' ' + e.message;
               return /[.!?]$/.test(m) ? m : m + '.';
-            }).filter(Boolean);
+            });
             if (msgs.length) {
               err.textContent = msgs.join(' ') + ' Please check the form and try again.';
               err.hidden = false;
             } else {
-              throw new Error('send failed');
+              if (window.console) console.warn('Formspree:', r.status, data);
+              throw new Error('fallback');
             }
           });
         })
-        .catch(function () { err.innerHTML = defaultErr; err.hidden = false; })
+        .catch(function () {
+          // Plain form post to the Formspree endpoint (the form's action attribute)
+          HTMLFormElement.prototype.submit.call(form);
+        })
         .then(function () { btn.disabled = false; });
     });
   });
