@@ -1,0 +1,5 @@
+# Housekeeping files that should not be published on adeaderele.com
+README.md
+README.txt
+*.zip
+.vercelignore
